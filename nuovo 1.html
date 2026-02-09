@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Isole Egadi</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to bottom, #87cefa, #ffffff);
+            color: #333;
+        }
+
+        header {
+            background: #0077b6;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        nav {
+            background: #023e8a;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px;
+        }
+
+        nav button {
+            background: #0096c7;
+            border: none;
+            padding: 10px 20px;
+            color: white;
+            cursor: pointer;
+            border-radius: 20px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav button:hover {
+            background: #00b4d8;
+            transform: scale(1.1);
+        }
+
+        section {
+            display: none;
+            padding: 40px;
+            animation: fadeIn 0.6s;
+        }
+
+        section.active {
+            display: block;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 700px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #0077b6;
+        }
+
+        footer {
+            background: #023e8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌊 Isole Egadi</h1>
+    <p>Un paradiso naturale al largo della Sicilia</p>
+</header>
+
+<nav>
+    <button onclick="mostra('home')">Home</button>
+    <button onclick="mostra('favignana')">Favignana</button>
+    <button onclick="mostra('levanzo')">Levanzo</button>
+    <button onclick="mostra('marettimo')">Marettimo</button>
+    <button onclick="mostra('info')">Curiosità</button>
+</nav>
+
+<section id="home" class="active">
+    <div class="card">
+        <h2>🏝️ Arcipelago delle Egadi</h2>
+        <p>
+            Le Isole Egadi si trovano al largo della costa occidentale della Sicilia,
+            davanti a Trapani. Sono un'area marina protetta famosa per le acque cristalline,
+            le grotte marine e la natura incontaminata.
+        </p>
+    </div>
+</section>
+
+<section id="favignana">
+    <div class="card">
+        <h2>🌞 Favignana</h2>
+        <p>
+            La più grande delle Egadi, famosa per la forma a farfalla.
+            Qui trovi Cala Rossa, Cala Azzurra e l’ex Tonnara Florio.
+        </p>
+        <p>
+            È perfetta per bici, mare e snorkeling.
+        </p>
+    </div>
+</section>
+
+<section id="levanzo">
+    <div class="card">
+        <h2>🐠 Levanzo</h2>
+        <p>
+            La più piccola e tranquilla delle isole.
+            Celebre per la Grotta del Genovese con incisioni preistoriche.
+        </p>
+        <p>
+            Ideale per chi ama la pace e il mare limpido.
+        </p>
+    </div>
+</section>
+
+<section id="marettimo">
+    <div class="card">
+        <h2>⛰️ Marettimo</h2>
+        <p>
+            L’isola più selvaggia e montuosa.
+            Ricca di sentieri, grotte marine e natura incontaminata.
+        </p>
+        <p>
+            Paradiso per escursionisti e sub.
+        </p>
+    </div>
+</section>
+
+<section id="info">
+    <div class="card">
+        <h2>ℹ️ Curiosità</h2>
+        <ul>
+            <li>🌊 È la più grande area marina protetta d’Europa</li>
+            <li>🐟 Fondali ricchissimi di fauna</li>
+            <li>🚤 Raggiungibili in aliscafo da Trapani</li>
+            <li>☀️ Clima mite tutto l’anno</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <p>Creato con ❤️ usando Notepad++</p>
+</footer>
+
+<script>
+    function mostra(sezione) {
+        let sezioni = document.querySelectorAll("section");
+        sezioni.forEach(s => s.classList.remove("active"));
+        document.getElementById(sezione).classList.add("active");
+    }
+</script>
+
+</body>
+</html>
